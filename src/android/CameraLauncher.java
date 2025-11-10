@@ -247,7 +247,6 @@ public class CameraLauncher extends CordovaPlugin implements MediaScannerConnect
         String[] permissoes;
         if (Build.VERSION.SDK_INT >= 33) {
             permissoes = new String[]{
-                    Manifest.permission.READ_MEDIA_IMAGES,
                     Manifest.permission.CAMERA
             };
         } else {
